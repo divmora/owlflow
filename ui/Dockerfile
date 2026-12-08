@@ -1,14 +1,14 @@
 # Development Dockerfile for OwlFlow UI with hot-reloading
-FROM node:22-alpine
+FROM node:26-alpine
 
 # Set working directory
 WORKDIR /app
 
-# Enable Corepack and pnpm
-RUN corepack enable && corepack prepare pnpm@9 --activate
+# Install pnpm (Node 25+ no longer bundles Corepack)
+RUN npm install -g pnpm@12.26.0
 
 # Copy package descriptors for optimal caching
-COPY package.json pnpm-lock.yaml* ./
+COPY package.json pnpm-lock.yaml* pnpm-workspace.yaml ./
 
 # Install all dependencies
 RUN pnpm install
