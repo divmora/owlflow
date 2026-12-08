@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1](https://github.com/divmora/owlflow/compare/v0.4.0...v0.4.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** bump UI dependencies ([#79](https://github.com/divmora/owlflow/issues/79)) ([542e3a3](https://github.com/divmora/owlflow/commit/542e3a3962c2e991c1c81f8c99e746ab400313fc))
+
 ## [0.4.0](https://github.com/divmora/owlflow/compare/v0.3.1...v0.4.0) (2026-10-27)
 
 
