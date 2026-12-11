@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.2](https://github.com/divmora/owlflow/compare/v0.4.1...v0.4.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** bump golang.org/x modules and pin Go toolchain to 1.27.5 ([#82](https://github.com/divmora/owlflow/issues/82)) ([afa570d](https://github.com/divmora/owlflow/commit/afa570db30eed503617c92acdd28941614790df6))
+
 ## [0.4.1](https://github.com/divmora/owlflow/compare/v0.4.0...v0.4.1) (2026-12-08)
 
 
