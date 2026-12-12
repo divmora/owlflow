@@ -37,8 +37,10 @@ RUN CGO_ENABLED=0 GOOS=${TARGETOS:-linux} GOARCH=${TARGETARCH:-amd64} \
 # ==============================================================================
 FROM alpine:3.24 AS final
 
-# Install runtime dependencies (certificates, timezone data)
-RUN apk update && apk add --no-cache \
+# Upgrade base packages to pick up Alpine security fixes released after the
+# alpine:3.24 tag was built (e.g. openssl CVE-2026-107496), then install
+# runtime dependencies (certificates, timezone data)
+RUN apk upgrade --no-cache && apk add --no-cache \
     ca-certificates \
     tzdata \
     && rm -rf /var/cache/apk/*
