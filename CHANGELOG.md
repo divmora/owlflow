@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.3](https://github.com/divmora/owlflow/compare/v0.4.2...v0.4.3) (2026-12-12)
+
+
+### Bug Fixes
+
+* **docker:** upgrade Alpine base packages to patch openssl CVE-2026-107496 ([#84](https://github.com/divmora/owlflow/issues/84)) ([cf6d187](https://github.com/divmora/owlflow/commit/cf6d18717716bd5f39ea421be00ca9205f264ad3))
+
 ## [0.4.2](https://github.com/divmora/owlflow/compare/v0.4.1...v0.4.2) (2026-12-11)
 
 
