@@ -42,7 +42,7 @@ RUN CGO_ENABLED=0 GOOS=${TARGETOS:-linux} GOARCH=${TARGETARCH:-amd64} \
 # ==============================================================================
 # Final Runtime Stage (Standalone / Non-Lambda)
 # ==============================================================================
-FROM alpine:3.24 AS final
+FROM alpine:3.25 AS final
 
 # Upgrade base packages to pick up Alpine security fixes released after the
 # alpine:3.24 tag was built (e.g. openssl CVE-2026-107496), then install
