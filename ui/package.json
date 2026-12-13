@@ -16,7 +16,7 @@
   "dependencies": {
     "@dagrejs/dagre": "^3.1.4",
     "@monaco-editor/react": "^4.7.0",
-    "@xyflow/react": "^13.0.3",
+    "@xyflow/react": "^13.1.0",
     "clsx": "^2.1.1",
     "lucide-react": "^1.88.0",
     "react": "^19.3.1",
