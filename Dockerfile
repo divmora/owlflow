@@ -46,7 +46,9 @@ FROM alpine:3.25 AS final
 
 # Upgrade base packages to pick up Alpine security fixes released after the
 # alpine:3.25 tag was built (e.g. openssl CVE-2026-107496), then install
-# runtime dependencies (certificates, timezone data)
+# runtime dependencies (certificates, timezone data). VERSION changes on every
+# build, so this layer never comes from the build cache.
+ARG VERSION=dev
 RUN apk upgrade --no-cache && apk add --no-cache \
     ca-certificates \
     tzdata \
