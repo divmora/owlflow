@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.4](https://github.com/divmora/owlflow/compare/v0.4.3...v0.4.4) (2026-12-22)
+
+
+### Bug Fixes
+
+* **docker:** install Alpine security fixes on every build ([#97](https://github.com/divmora/owlflow/issues/97)) ([6ecc44b](https://github.com/divmora/owlflow/commit/6ecc44b40b2c5d76b0378d2aa9028685b55e1d61))
+
 ## [0.4.3](https://github.com/divmora/owlflow/compare/v0.4.2...v0.4.3) (2026-12-12)
 
 
