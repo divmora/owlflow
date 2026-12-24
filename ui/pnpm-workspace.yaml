@@ -1,2 +1,5 @@
 allowBuilds:
   esbuild: false
+overrides:
+  # monaco-editor 0.58.0 pins dompurify 3.4.17 (Dependabot alerts 9, 10)
+  dompurify: ^3.5.2
