@@ -5,7 +5,7 @@ FROM node:26-alpine
 WORKDIR /app
 
 # Install pnpm (Node 25+ no longer bundles Corepack)
-RUN npm install -g pnpm@12.29.0
+RUN npm install -g pnpm@12.30.1
 
 # Copy package descriptors for optimal caching
 COPY package.json pnpm-lock.yaml* pnpm-workspace.yaml ./
